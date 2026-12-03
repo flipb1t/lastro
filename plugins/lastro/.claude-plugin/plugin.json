@@ -1,0 +1,8 @@
+{
+  "name": "lastro",
+  "version": "0.1.0",
+  "description": "Work standard for AI agents on software projects: Research-to-Learn workflow, backpressure, load limits, gates, memory and performance. English edition.",
+  "license": "MIT",
+  "author": {"name": "lastro contributors"},
+  "keywords": ["agents", "workflow", "backpressure", "load-limits", "performance", "spec-driven", "tdd"]
+}
