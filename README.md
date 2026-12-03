@@ -100,7 +100,7 @@ The Portuguese edition (`lastro-pt`) uses Portuguese names for commands and agen
 ## Install
 
 ```bash
-claude plugin marketplace add <owner>/lastro
+claude plugin marketplace add flipb1t/lastro
 claude plugin install lastro@lastro        # English
 claude plugin install lastro-pt@lastro    # Portuguese (Brazil)
 ```

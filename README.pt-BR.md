@@ -100,7 +100,7 @@ Na edição em inglês (`lastro`) os comandos são `/lastro:start`, `change`, `b
 ## Instalação
 
 ```bash
-claude plugin marketplace add <owner>/lastro
+claude plugin marketplace add flipb1t/lastro
 claude plugin install lastro@lastro        # English
 claude plugin install lastro-pt@lastro    # Português (Brasil)
 ```
