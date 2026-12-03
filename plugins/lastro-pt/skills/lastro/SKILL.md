@@ -27,11 +27,11 @@ Só com meta na spec ou pedido do humano.
 - Cenário reproduzível e versionado no repositório (k6, Locust). Veja `template-carga.md`.
 - Metas em percentil (p95/p99), vazão e taxa de erro. Nunca usar média como meta.
 - Regressão reprova só acima da tolerância da spec, na mesma máquina e cenário, e confirmada em nova rodada.
-- Limitar a aplicação a 1,5 CPU e 3 GB: `docker run --cpus=1.5 --memory=3g`. O gerador de carga roda fora do limite e sozinho.
+- Limitar a aplicação a 1,5 CPU e 3 GB: `docker run -d --cpus=1.5 --memory=3g --memory-swap=3g`. `--memory-swap` igual a `--memory` impede swap extra (teto real); `-d` libera o terminal para o k6. O gerador de carga roda fora do limite e sozinho.
 - Dados com volume realista, senão índice faltando não aparece.
 - Aquecer antes de medir. Repetir e olhar a variação.
 - Soak (teste longo, para vazamento) só se pedido.
-- NUNCA rodar contra produção nem contra API de terceiro (pagamento, e-mail, fiscal). Usar stub ou mock. Exceção só com ordem explícita.
+- NUNCA rodar contra produção nem contra API de terceiro (pagamento, e-mail, fiscal), mesmo em homologação. Usar stub ou mock. Exceção só com ordem explícita.
 
 ## 4. Linha de base e eliminação
 

@@ -50,9 +50,9 @@ Instale uma edição, não as duas. Sem `--scope`, o plugin é instalado para o 
 /lastro-pt:auditar src/pedidos
 ```
 
-## Companion: keel
+## Companheiro: keel
 
-How the agent works (workflow, gates, limits): https://github.com/flipb1t/keel
+Como o agente trabalha (fluxo, gates, limites): https://github.com/flipb1t/keel
 
 ## Contribuição
 

@@ -6,7 +6,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versio
 ## [0.2.0] - 2026-12-02
 
 ### Changed
-- BREAKING: escopo reduzido a performance e backpressure do sistema; o fluxo de trabalho (comandos start/change/..., agentes, papéis por modelo) saiu para o projeto keel (https://github.com/flipb1t/keel).
+- BREAKING: scope reduced to performance and backpressure of the system; the workflow (start/change/... commands, agents, roles per model) moved to the keel project (https://github.com/flipb1t/keel).
 
 ### Added
 - Skill `lastro` rewritten with seven sections: measure first, targets in the spec, load test as a sensor, baseline and elimination, backpressure, checklist, observability.

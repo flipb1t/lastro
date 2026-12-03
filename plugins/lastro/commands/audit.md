@@ -1,5 +1,6 @@
 ---
 description: Read-only scan of the code for performance and backpressure defects, with a report by severity
+allowed-tools: Read Grep Glob Bash(git diff:*) Bash(git log:*)
 argument-hint: <path, module or diff to audit>
 ---
 

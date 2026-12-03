@@ -27,11 +27,11 @@ Run only when the spec has a target or the human asks.
 - Scenario reproducible and versioned in the repository (k6, Locust). See `load-test-template.md`.
 - Targets in percentiles (p95/p99), throughput and error rate. Never use the average as a target.
 - A regression fails only above the spec tolerance, on the same machine and scenario, and confirmed in a new round.
-- Limit the application to 1.5 CPU and 3 GB: `docker run --cpus=1.5 --memory=3g`. The load generator runs outside that limit and alone.
+- Limit the application to 1.5 CPU and 3 GB: `docker run -d --cpus=1.5 --memory=3g --memory-swap=3g`. `--memory-swap` equal to `--memory` blocks extra swap (a real ceiling); `-d` frees the terminal for k6. The load generator runs outside that limit and alone.
 - Data with realistic volume, otherwise a missing index does not show up.
 - Warm up before measuring. Repeat and look at the variance.
 - Soak test (long run, for leaks) only if requested.
-- NEVER run against production or against a third-party API (payment, e-mail, tax). Use a stub or mock. Exception only with an explicit order.
+- NEVER run against production or against a third-party API (payment, e-mail, tax), even in a sandbox/staging environment. Use a stub or mock. Exception only with an explicit order.
 
 ## 4. Baseline and elimination
 

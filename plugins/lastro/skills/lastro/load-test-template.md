@@ -10,20 +10,21 @@ Save as `perf/scenario.js` and version it.
 import http from 'k6/http';
 import { check, sleep } from 'k6';
 
+const BASE = __ENV.BASE_URL || 'http://localhost:8080';
+
 export const options = {
-  stages: [
-    { duration: '1m', target: 10 },   // warm-up (not evaluated)
-    { duration: '3m', target: 50 },   // steady load
-    { duration: '1m', target: 0 },    // ramp down
-  ],
+  scenarios: {
+    warmup: { executor: 'constant-vus', vus: 10, duration: '1m' },            // not evaluated
+    steady: { executor: 'constant-vus', vus: 50, duration: '3m', startTime: '1m' },
+  },
   thresholds: {
-    http_req_duration: ['p(95)<300', 'p(99)<800'],  // ms, from the spec
-    http_req_failed: ['rate<0.01'],                  // under 1% errors
+    'http_req_duration{scenario:steady}': ['p(95)<300', 'p(99)<800'],  // ms, from the spec
+    'http_req_failed{scenario:steady}': ['rate<0.01'],                  // under 1% errors
   },
 };
 
 export default function () {
-  const res = http.get(`${__ENV.BASE_URL}/api/items?limit=50`);
+  const res = http.get(`${BASE}/api/items?limit=50`);
   check(res, { 'status is 200': (r) => r.status === 200 });
   sleep(1);
 }
@@ -34,9 +35,11 @@ export default function () {
 The application is limited. The load generator runs outside the limit, alone on its machine or container.
 
 ```bash
-docker run --rm --cpus=1.5 --memory=3g -p 8080:8080 my-app:test
+docker run --rm -d --cpus=1.5 --memory=3g --memory-swap=3g -p 8080:8080 my-app:test
 k6 run -e BASE_URL=http://localhost:8080 perf/scenario.js
 ```
+
+`--memory-swap` equal to `--memory` blocks extra swap (a real ceiling); `-d` frees the terminal for k6.
 
 Use a database with realistic data volume. Repeat at least 3 rounds and compare the variance.
 

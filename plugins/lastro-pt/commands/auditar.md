@@ -1,5 +1,6 @@
 ---
 description: Varredura somente leitura do código atrás de defeitos de performance e backpressure, com relatório por gravidade
+allowed-tools: Read Grep Glob Bash(git diff:*) Bash(git log:*)
 argument-hint: <caminho, módulo ou diff a auditar>
 ---
 

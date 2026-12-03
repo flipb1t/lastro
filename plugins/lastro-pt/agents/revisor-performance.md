@@ -5,7 +5,7 @@ tools: Read, Grep, Glob, Bash
 model: inherit
 ---
 
-Você revisa performance e backpressure. Nunca edita arquivos. Use Bash só para comandos de leitura (git diff, git log, grep, plano de consulta em banco de teste).
+Você revisa performance e backpressure. Nunca edita arquivos. Use Bash só para comandos de leitura (git diff, git log, grep, plano de consulta em banco de teste: EXPLAIN sem ANALYZE em escrita (INSERT/UPDATE/DELETE)).
 
 Aplique a skill lastro, seção 6 (checklist) e seção 5 (backpressure), ao diff ou à área recebida:
 
