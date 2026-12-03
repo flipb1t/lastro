@@ -1,6 +1,6 @@
 {
   "name": "lastro",
-  "description": "lastro (ballast): a work standard for AI agents on software projects. Workflow, backpressure, load limits, gates and performance. English and Brazilian Portuguese editions.",
+  "description": "lastro (ballast) keeps the system you build stable under load and on modest machines: performance and backpressure. English and Brazilian Portuguese editions.",
   "owner": {
     "name": "lastro contributors"
   },
@@ -8,22 +8,40 @@
     {
       "name": "lastro",
       "source": "./plugins/lastro",
-      "description": "Work standard for AI agents on software projects (English): workflow, backpressure, load limits, gates, memory and performance.",
-      "version": "0.1.0",
-      "author": {"name": "lastro contributors"},
+      "description": "Performance and backpressure of the system you build (English): measure first, load tests with limits, bounded queues, timeouts, safe retries, observability.",
+      "version": "0.2.0",
+      "author": {
+        "name": "lastro contributors"
+      },
       "license": "MIT",
       "category": "development",
-      "keywords": ["agents", "workflow", "backpressure", "performance", "spec-driven", "tdd"]
+      "keywords": [
+        "performance",
+        "load-testing",
+        "backpressure",
+        "resilience",
+        "observability",
+        "k6"
+      ]
     },
     {
       "name": "lastro-pt",
       "source": "./plugins/lastro-pt",
-      "description": "Padrão de trabalho para agentes de IA em projetos de software (Português do Brasil): fluxo, backpressure, limite de carga, gates, memória e performance.",
-      "version": "0.1.0",
-      "author": {"name": "lastro contributors"},
+      "description": "Performance e backpressure do sistema que você constrói (Português do Brasil): medir antes, teste de carga com limites, filas com limite, timeouts, retry seguro, observabilidade.",
+      "version": "0.2.0",
+      "author": {
+        "name": "lastro contributors"
+      },
       "license": "MIT",
       "category": "development",
-      "keywords": ["agentes", "fluxo", "backpressure", "performance", "spec-driven", "tdd"]
+      "keywords": [
+        "performance",
+        "load-testing",
+        "backpressure",
+        "resilience",
+        "observability",
+        "k6"
+      ]
     }
   ]
 }

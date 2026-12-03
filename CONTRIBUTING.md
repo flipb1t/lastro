@@ -9,7 +9,7 @@ The repository ships two editions of the same content:
 - `plugins/lastro` (English, the default)
 - `plugins/lastro-pt` (Brazilian Portuguese)
 
-Every change to one edition must be made in the other in the same pull request. This covers the skill, commands, agents, and the READMEs (`README.md` and `README.pt-BR.md`). A PR that touches only one language will not be merged, unless it fixes a translation or wording issue specific to that language.
+Every change to one edition must be made in the other in the same pull request. This covers the skill, the load test template, commands, the agent, and the READMEs (`README.md` and `README.pt-BR.md`). A PR that touches only one language will not be merged, unless it fixes a translation or wording issue specific to that language.
 
 ## Pull requests
 

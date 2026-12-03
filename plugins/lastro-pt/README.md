@@ -1,7 +1,6 @@
 # lastro-pt
 
-Edição em Português do Brasil do lastro: padrão de trabalho para agentes de IA em projetos de software
-(fluxo, backpressure, limite de carga, gates, memória e performance).
+Edição em Português do Brasil do lastro: performance e backpressure do sistema que você constrói. Uma skill com sete regras (medir antes, metas na spec, teste de carga com limite de recursos, linha de base e eliminação, backpressure, checklist de padrões caros, observabilidade), um modelo de teste de carga em k6, três comandos (medir, carga, auditar) e um agente somente leitura (revisor-performance).
 
 Documentação completa, instalação e uso: [README.pt-BR.md](../../README.pt-BR.md).
 

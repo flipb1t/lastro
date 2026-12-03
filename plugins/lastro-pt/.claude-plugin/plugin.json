@@ -1,8 +1,17 @@
 {
   "name": "lastro-pt",
-  "version": "0.1.0",
-  "description": "Padrão de trabalho para agentes de IA em projetos de software: fluxo Research-to-Aprender, backpressure, limite de carga, gates, memória e performance. Edição em Português do Brasil.",
-  "author": {"name": "lastro contributors"},
+  "version": "0.2.0",
+  "description": "Performance e backpressure do sistema que você constrói: medir antes de otimizar, teste de carga com limite de recursos, filas com limite, timeouts, retry seguro e observabilidade. Edição em Português do Brasil.",
   "license": "MIT",
-  "keywords": ["agentes", "fluxo", "backpressure", "limite-de-carga", "performance", "spec-driven", "tdd"]
+  "author": {
+    "name": "lastro contributors"
+  },
+  "keywords": [
+    "performance",
+    "load-testing",
+    "backpressure",
+    "resilience",
+    "observability",
+    "k6"
+  ]
 }

@@ -1,8 +1,17 @@
 {
   "name": "lastro",
-  "version": "0.1.0",
-  "description": "Work standard for AI agents on software projects: Research-to-Learn workflow, backpressure, load limits, gates, memory and performance. English edition.",
+  "version": "0.2.0",
+  "description": "Performance and backpressure of the system you build: measure before optimizing, load tests with resource limits, bounded queues, timeouts, safe retries and observability. English edition.",
   "license": "MIT",
-  "author": {"name": "lastro contributors"},
-  "keywords": ["agents", "workflow", "backpressure", "load-limits", "performance", "spec-driven", "tdd"]
+  "author": {
+    "name": "lastro contributors"
+  },
+  "keywords": [
+    "performance",
+    "load-testing",
+    "backpressure",
+    "resilience",
+    "observability",
+    "k6"
+  ]
 }
